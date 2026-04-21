@@ -1,0 +1,1049 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.nav-buttons{
+    margin-left:60%;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    padding-top: 100px;
+}
+
+#logo {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 24px; /* Adjust size as needed */
+    color: #000; /* Change color if needed */
+    text-decoration: none; /* Remove underline from link */
+}
+
+h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffc400;
+
+}
+
+h2{
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+h3{
+    font-size: 1.5rem;
+    font-weight: 800;
+    
+}
+
+h4{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+h5{
+    font-size: 1rem;
+    font-weight: 400;
+    color: black;
+}
+
+h6{
+    color:#D8D8D8;
+}
+
+
+button{
+    font-size: 0.8rem;
+    font-weight: 900;
+    outline: none;
+    border: none;
+    background-color: #1d1d1d;
+    color: aliceblue;
+    padding: 13px 30px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.5s ease;
+    text-decoration: none;
+
+}
+
+button:hover{
+    background-color:#ffc400;
+}
+
+
+.navbar{
+    font-size: 16px;
+    padding-top: 2 rem;
+    padding-bottom: 2 rem;
+    top: 0;
+    left: 0;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-light .navbar-nav .nav-link{
+
+    padding: 0 20px;
+    color: #000;
+    transition: 0.4s ease;
+    white-space: nowrap;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar i:hover,
+.navbar-light .navbar-nav .nav-link.active,
+.navbar i:hover{
+    color: #ffc400;
+
+}
+
+.navbar i {
+    font-size: 1.2rem;
+    padding: 0 0.7px;
+    transition: 0.4s ease;;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+@media only screen and (max-width:990px) {
+    .nav-buttons{
+        margin: 10px;
+    }
+
+    .nav-buttons ul{
+       margin: 1 rem;
+       justify-content: flex-start; 
+       align-items: flex-start;
+       text-align: left;
+    }
+
+
+    .nav-buttons ul.fas{
+        margin: 20px 5px 10px 20px;
+
+    }
+
+}
+
+
+#home{
+    background-image: url('../imgs/back.jpg');
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+#home span {
+    color: #ffc400;
+}
+
+
+/* Fashion Parallax Banner */
+#fashion-banner {
+    position: relative;
+    width: 100%;
+    height: 80vh; /* Adjust height as needed */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Image with Aesthetic Effects */
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    
+    /* Aesthetic Effects */
+    filter: brightness(60%) contrast(120%) saturate(110%) blur(2px);
+    transition: filter 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+/* Hover Effect: Sharpen and Zoom */
+#fashion-banner:hover .banner-img {
+    filter: brightness(80%) contrast(130%) saturate(140%) blur(0px);
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Text Overlay */
+.banner-content {
+    position: relative;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay for readability */
+    padding: 20px 40px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px); /* Glassmorphism effect */
+    text-align: center;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Stylish Typography */
+.banner-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.2);
+}
+
+.banner-content p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    font-weight: 300;
+    text-shadow: 1px 1px 8px rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    #fashion-banner {
+        height: 60vh;
+    }
+
+    .banner-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .banner-content p {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-content h1 {
+        font-size: 2rem;
+    }
+
+    .banner-content p {
+        font-size: 1rem;
+    }
+}
+
+#fashion-banner {
+    overflow: hidden;
+}
+
+
+
+
+/* New Arrivals Section */
+#new {
+    padding: 40px 0;
+    background-color: #f8f9fa; /* Light gray background */
+    margin: 0;
+    padding: 0;
+}
+
+/* Image Styling */
+#new .item {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#new .item img {
+    width: 100%;
+    height: 100%; /* Maintains aspect ratio */
+    object-fit: cover; 
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Ensures row structure and prevents wrapping issues */
+#new .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Large screens (Desktop) - 3 images side by side */
+@media (min-width: 1025px) {
+    #new .item {
+        width: 33.33%; /* Ensures 3 equal columns */
+    }
+}
+
+/* Medium screens (Tablets) - Image 1 & 2 side by side, Image 3 centered below */
+@media (max-width: 1024px) {
+    #new .item:nth-child(1),
+    #new .item:nth-child(2) {
+        width: 50%; /* Two images side by side */
+    }
+    
+    #new .item:nth-child(3) {
+        width: 100%; /* Full width to center it */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+/* Small screens (Phones) - All images stack */
+@media (max-width: 600px) {
+    #new .item {
+        width: 100%; /* Full width for stacking */
+    }
+}
+
+
+
+
+
+/* Overlay Details */
+#new .details {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffc400;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+#new .item:hover .details {
+    opacity: 1;
+}
+
+/* Typography */
+#new .details h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+}
+
+/* Shop Button */
+.shop-btn {
+    background: #ffc400;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+
+}
+
+.shop-btn:hover {
+    background: #ffdb4d;
+    transform: scale(1.05);
+}
+
+/* Responsive Alignment */
+@media (max-width: 768px) {
+    #new .details {
+        padding: 10px;
+    }
+
+    #new .details h2 {
+        font-size: 20px;
+    }
+
+    .shop-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Product */
+
+.image-container {
+    width: 100%;
+    height: 250px; /* Set a fixed height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+        
+}
+
+.product img{
+    transition: 0.3s all;
+
+}
+
+
+.image-container img {
+    width: auto;
+    height: 100%;
+    object-fit: contain; /* Ensures the full image is displayed without cropping */
+}
+
+.product {
+    padding: 10px; /* Adds spacing between products */
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.product img {
+    width: 100%;
+    height: 250px; /* Adjust this value based on your design preference */
+    object-fit: contain; /* Ensures images are cropped if necessary to maintain aspect ratio */
+    border-radius: 10px; /* Optional: Adds rounded corners */
+  }
+  
+.product:hover img{
+    opacity: 0.7
+}
+
+.product .buy-btn{
+    background-color: #ffc400;
+    transform: translateY(50px);
+    opacity: 0;
+    transition: 0.3 all;
+    color: #fff;
+}
+
+.product:hover .buy-btn{
+    transform: translateY(0px);
+    opacity: 1;
+    color: black;
+
+}
+
+
+
+hr{
+    width: 30px;
+    height: 3px !important;
+    opacity: 1 !important;
+    background-color: #ffc400;
+}
+
+
+.star{
+    padding: 10px 0;
+
+}
+
+.star i{
+    font-size: 0.9 rem;
+    color: goldenrod;
+}
+
+
+#banner{
+    background-image: url('../imgs/back.jpg');
+    width: 100%;
+    height: 60vh;
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: 0px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+#banner h1{
+    color: #ffc400;
+}
+
+#banner h4{
+    color: #fff;
+}
+
+
+
+#banner button{
+    background-color: #ffc400;
+}
+
+#banner button:hover{
+    background-color: black;
+}
+
+/* Main Footer Container */
+footer {
+    background-color: #222222;
+    color: #fff;
+    font-size: 1rem;
+    padding-top: 2rem;
+}
+
+/* Headings */
+footer h5 {
+    color: #D8D8D8;
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+footer h6 {
+    color: #ccc;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+/* Paragraphs */
+footer p {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+}
+
+/* Links / Social Icons */
+footer a {
+    color: #000;
+    height: 40px;
+    width: 40px;
+    background-color: #fff;
+    display: inline-block;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 38px;
+    transition: 0.3s ease;
+    margin: 0 5px;
+    font-size: 1.1rem;
+}
+
+footer a:hover {
+    color: #fff;
+    background-color: #ffc400;
+}
+
+/* Contact Info Card */
+footer .contact-info {
+    background-color: #2e2e2e;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Optional: highlight Contact Us heading */
+footer .contact-info h5 {
+    color: #ffc400;
+    font-size: 1.5rem;
+}
+
+footer .contact-info h6 {
+    color: #f1f1f1;
+}
+
+/* Responsive Google Map */
+footer .map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+    border-radius: 12px;
+    margin-top: 1rem;
+}
+
+footer .map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 0;
+}
+
+/* Payment & Copyright Section */
+footer .copyright {
+    padding-top: 1rem;
+    margin-top: 2rem;
+    border-top: 1px solid #444;
+    text-align: center;
+}
+
+footer .copyright img {
+    width: 150px;
+    margin-bottom: 0.5rem;
+}
+
+footer .quote-text {
+    color: #ffc400;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+
+
+
+
+.small-img-group{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.small-img-col{
+    flex-basis: 25%;
+    cursor: pointer;
+}
+
+
+.single-product {
+    margin-top: 120px; /* Adjust based on navbar height */
+}
+
+.single-product input {
+    width: 50px;
+    height: 50px;
+    padding-left: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    /* Remove margin-top here */
+}
+
+.single-product input:focus {
+    outline: none;
+}
+
+.single-product .buy-btn {
+    background-color: #ffc400;
+    opacity: 1;
+    transition: 0.4s all;
+}
+
+.single-product .buy-btn:hover {
+    background-color: #222222;
+}
+
+
+
+/* Cart */
+
+.cart table{
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+.cart .product-info{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cart th{
+    text-align: left;
+    padding: 5px 10px;
+    color: #fff;
+    background-color: black;
+
+}
+
+.cart td{
+    padding: 10px 20px;
+}
+
+.cart td img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+
+}
+
+.cart td input{
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+}
+
+
+.cart td a{
+    color: #ffc400;
+}
+
+.cart .remove-btn{
+    color:#ffc400;
+    text-decoration: none;
+    font-size: 15 px;
+    background-color: #fff;
+    border: none;
+    width: auto;
+  
+}
+
+/* Hover effect for the remove button */
+.remove-btn:hover {
+    background-color: black;  /* black color when hovered */
+    color: white;               /* White text color */
+    cursor: pointer;           /* Change cursor to a pointer */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+
+
+.cart .edit-btn{
+    color:#ffc400 ;
+    text-decoration: none;
+    font-size: 15px;
+    background-color: #fff;
+    border: none;
+}
+
+
+.cart .product-info{
+    margin: 3px;
+}
+
+
+.cart-total{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cart-total table{
+    width: 100%;
+    max-width: 500px;
+    border-top: 6px solid #ffc400;
+}
+
+td:last-child{
+    text-align: right;
+}
+
+th:last-child{
+    text-align: right;
+}
+
+.check-container{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.checkout-btn{
+    background-color: black;
+    color: #fff;
+}
+
+
+/* Login */
+
+#login-form{
+    width: 50%;
+    margin: 5px auto;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ffc400;
+}
+
+#login-form input{
+    width: 50%;
+    margin: 5px auto;
+}
+
+#login-form #login-btn{
+    background-color: #ffc400;
+    color: #fff;
+}
+
+#login-form #register-url{
+    color: #ffc400;
+}
+
+
+
+/* Register */
+
+#register-form{
+    width: 50%;
+    margin: 5px auto;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ffc400;
+}
+
+#register-form input{
+    width: 50%;
+    margin: 5px auto;
+
+}
+
+#register-form #register-btn{
+    background-color: #ffc400;
+    color: #fff;
+}
+
+#register-form #login-url{
+    color: #ffc400;
+}
+
+
+/* Account Section */
+#account-form {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+#account-form input {
+    margin: 5px auto;
+    display: block;
+    width: 100%;
+}
+
+#account-form #change-pass-btn {
+    color: #fff;
+    background-color: #ffc400;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.account-info p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.account-info span {
+    font-weight: bold;
+    color: #333;
+    margin-left: 5px;
+}
+
+.account-info #order-btn, 
+.account-info #logout-btn {
+    color: #ffc400;
+    text-decoration: none;
+}
+
+/* Orders Section */
+.orders table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders .product-info {
+    display: flex;
+    align-items: center;
+}
+
+.orders th {
+    padding: 10px;
+    color: #fff;
+    background-color: black;
+}
+
+
+
+.orders td {
+    padding: 10px 20px;
+}
+
+.orders td img {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .col-md-6 {
+        width: 50%;
+        float: left;
+    }
+}
+
+
+
+/* Checkout */
+
+#checkout-form .checkout-small-element{
+    display: inline-block;
+    width: 48%;
+    margin: 10px auto;
+}
+
+#checkout-form .checkout-large-element{
+    width: 97%;   
+}
+
+#checkout-form .checkout-btn-container{
+    margin: 10px;
+    text-align: right;
+    margin-right: 40px;
+}
+
+#checkout-form #checkout-btn{
+    color:#fff ;
+    background-color: #ffc400;
+}
+
+
+/* Contact */
+
+#contact span{
+    color: #ffc400;
+}
+
+
+.custom-btn {
+    background-color: black; /* Green background */
+    color: white; /* White text */
+    padding: 12px 30px; /* Top/Bottom, Left/Right padding */
+    font-size: 18px; /* Larger text */
+    border-radius: 30px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover effect */
+    display: inline-block; /* For proper margin and padding */
+}
+
+.custom-btn:hover {
+    background-color: #ffc400; /* Darker green on hover */
+    transform: scale(1.05); /* Slightly enlarge the button on hover */
+}
+
+.custom-btn:active {
+    transform: scale(1); /* Return to normal size when clicked */
+}
+
+.custom-btn:focus {
+    outline: none; /* Remove the focus outline */
+}
+
+.mt-4 {
+    margin-top: 1.5rem; /* Adjust the margin to match your existing layout */
+}
+
+
+/* Brand Story Section */
+.brand-story {
+    padding: 50px 0;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+/* Adjust Container */
+.brand-story .container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Header */
+.brand-story-header h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.brand-story-header p {
+    font-size: 1.2em;
+    color: #777;
+}
+
+/* Flexbox for Content */
+.brand-story-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* Story Text */
+.story-text {
+    width: 55%;
+}
+
+.story-text h3 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.story-text p {
+    font-size: 1.2em;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Story Image */
+.story-image {
+    width: 40%;
+    max-width: 400px;
+    flex-shrink: 0; /* Prevent shrinking */
+    margin-left: 20px; /* Space between text and image */
+}
+
+.story-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Call-to-Action */
+.call-to-action {
+    margin-top: 40px;
+    background-color: #333;
+    padding: 30px;
+    color: #fff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.call-to-action h4 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.call-to-action p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background-color: #ffc400;
+    padding: 15px 30px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e0a800;
+}
+
+
+  

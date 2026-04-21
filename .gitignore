@@ -1,0 +1,7 @@
+# Database dumps
+evercart.sql
+
+# Docker
+docker-compose.yml
+Dockerfile
+
